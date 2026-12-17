@@ -1,4 +1,4 @@
-package com.food.application;
+package com.food.Application;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
